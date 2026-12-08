@@ -41,7 +41,7 @@ class Admin_Includes_Plugin_ActivatePlugin_Test extends WP_UnitTestCase {
 		update_site_option( 'active_sitewide_plugins', array() );
 
 		$this->slug            = 'activation-test-plugin-' . wp_generate_password( 8, false );
-		$this->old_networkwide = array_key_exists( 'networkwide', $_GET ) ? $_GET['networkwide'] : null;
+		$this->old_networkwide = $_GET['networkwide'] ?? null;
 		$this->redirects       = array();
 
 		add_filter( 'wp_redirect', array( $this, 'record_redirect' ) );

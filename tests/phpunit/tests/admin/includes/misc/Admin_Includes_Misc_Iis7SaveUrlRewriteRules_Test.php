@@ -54,10 +54,10 @@ class Admin_Includes_Misc_Iis7SaveUrlRewriteRules_Test extends WP_UnitTestCase {
 		require_once ABSPATH . 'wp-admin/includes/misc.php';
 		require_once ABSPATH . 'wp-admin/includes/file.php';
 
-		$this->orig_script_filename = isset( $_SERVER['SCRIPT_FILENAME'] ) ? $_SERVER['SCRIPT_FILENAME'] : null;
-		$this->orig_iis_rewritten   = isset( $_SERVER['IIS_WasUrlRewritten'] ) ? $_SERVER['IIS_WasUrlRewritten'] : null;
-		$this->orig_iis_url_rewrite = isset( $_SERVER['IIS_UrlRewriteModule'] ) ? $_SERVER['IIS_UrlRewriteModule'] : null;
-		$this->orig_is_iis7         = isset( $is_iis7 ) ? $is_iis7 : null;
+		$this->orig_script_filename = $_SERVER['SCRIPT_FILENAME'] ?? null;
+		$this->orig_iis_rewritten   = $_SERVER['IIS_WasUrlRewritten'] ?? null;
+		$this->orig_iis_url_rewrite = $_SERVER['IIS_UrlRewriteModule'] ?? null;
+		$this->orig_is_iis7         = $is_iis7 ?? null;
 
 		$this->temp_home = get_temp_dir() . 'wp_iis_test_home_' . uniqid( '', true ) . '/';
 		mkdir( $this->temp_home );

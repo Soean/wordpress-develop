@@ -22,7 +22,7 @@ class General_UserCanRichedit_Test extends WP_UnitTestCase {
 
 		parent::set_up();
 
-		$this->orig_is_chrome = isset( $is_chrome ) ? $is_chrome : null;
+		$this->orig_is_chrome = $is_chrome ?? null;
 	}
 
 	/**

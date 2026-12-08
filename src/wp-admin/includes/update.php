@@ -716,8 +716,8 @@ function wp_get_translation_update_plugin_names() {
  * @return string The translation update name.
  */
 function wp_get_translation_update_name( $update, $plugin_names = null ) {
-	$type = isset( $update->type ) ? $update->type : '';
-	$slug = isset( $update->slug ) ? $update->slug : '';
+	$type = $update->type ?? '';
+	$slug = $update->slug ?? '';
 
 	switch ( $type ) {
 		case 'core':
@@ -794,8 +794,8 @@ function wp_get_translation_update_data() {
 
 	foreach ( $available_updates as $update ) {
 		$translation_update_id = wp_get_translation_update_id( $update );
-		$language              = isset( $update->language ) ? $update->language : '';
-		$type                  = isset( $update->type ) ? $update->type : '';
+		$language              = $update->language ?? '';
+		$type                  = $update->type ?? '';
 		$deferred              = isset( $deferred_translation_updates[ $translation_update_id ] );
 
 		if ( 'plugin' === $type && null === $plugin_names ) {
@@ -809,9 +809,9 @@ function wp_get_translation_update_data() {
 			'language'      => wp_get_translation_update_language( $language ),
 			'language_code' => $language,
 			'name'          => wp_get_translation_update_name( $update, $plugin_names ),
-			'slug'          => isset( $update->slug ) ? $update->slug : '',
+			'slug'          => $update->slug ?? '',
 			'type'          => $type,
-			'version'       => isset( $update->version ) ? $update->version : '',
+			'version'       => $update->version ?? '',
 		);
 	}
 

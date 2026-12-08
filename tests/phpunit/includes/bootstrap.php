@@ -464,7 +464,7 @@ class WP_PHPUnit_Util_Getopt {
 
 		foreach ( $argv as $index => $argument ) {
 			$option = $argument;
-			$value  = isset( $argv[ $index + 1 ] ) ? $argv[ $index + 1 ] : '';
+			$value  = $argv[ $index + 1 ] ?? '';
 
 			if ( 0 === strpos( $option, '--group=' ) ) {
 				$value  = substr( $option, strlen( '--group=' ) );
