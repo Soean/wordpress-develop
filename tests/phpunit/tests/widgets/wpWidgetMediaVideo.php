@@ -262,7 +262,7 @@ class Tests_Widgets_wpWidgetMediaVideo extends WP_UnitTestCase {
 		$this->assertStringContainsString( 'width:100%', $output );
 		$this->assertStringNotContainsString( 'height=', $output );
 		$this->assertStringNotContainsString( 'width="', $output );
-		$this->assertStringContainsString( 'small-video.m4v', $output );// Auto parses dimensions.
+		$this->assertStringContainsString( 'small-video.m4v', $output ); // Auto parses dimensions.
 
 		ob_start();
 		$widget->render_media(

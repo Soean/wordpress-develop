@@ -175,7 +175,8 @@ class Tests_Interactivity_API_WpInteractivityAPI extends WP_UnitTestCase {
 		$this->assertSame(
 			array( 'c' => 3 ),
 			$this->interactivity->config( 'otherPlugin' )
-		);  }
+		);
+	}
 
 	/**
 	 * Tests that existing keys in the initial state and configuration can be

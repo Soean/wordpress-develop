@@ -835,15 +835,15 @@ class WP_Test_REST_Autosaves_Controller extends WP_Test_REST_Post_Type_Controlle
 		$rendered_content = apply_filters( 'the_content', $autosave->post_content );
 		$this->assertSame( $rendered_content, $response['content']['rendered'] );
 
-		$this->assertSame( mysql_to_rfc3339( $autosave->post_date ), $response['date'] ); //@codingStandardsIgnoreLine
-		$this->assertSame( mysql_to_rfc3339( $autosave->post_date_gmt ), $response['date_gmt'] ); //@codingStandardsIgnoreLine
+		$this->assertSame( mysql_to_rfc3339( $autosave->post_date ), $response['date'] ); // @codingStandardsIgnoreLine
+		$this->assertSame( mysql_to_rfc3339( $autosave->post_date_gmt ), $response['date_gmt'] ); // @codingStandardsIgnoreLine
 
 		$rendered_guid = apply_filters( 'get_the_guid', $autosave->guid, $autosave->ID );
 		$this->assertSame( $rendered_guid, $response['guid']['rendered'] );
 
 		$this->assertSame( $autosave->ID, $response['id'] );
-		$this->assertSame( mysql_to_rfc3339( $autosave->post_modified ), $response['modified'] ); //@codingStandardsIgnoreLine
-		$this->assertSame( mysql_to_rfc3339( $autosave->post_modified_gmt ), $response['modified_gmt'] ); //@codingStandardsIgnoreLine
+		$this->assertSame( mysql_to_rfc3339( $autosave->post_modified ), $response['modified'] ); // @codingStandardsIgnoreLine
+		$this->assertSame( mysql_to_rfc3339( $autosave->post_modified_gmt ), $response['modified_gmt'] ); // @codingStandardsIgnoreLine
 		$this->assertSame( $autosave->post_name, $response['slug'] );
 
 		$rendered_title = get_the_title( $autosave->ID );

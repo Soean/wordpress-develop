@@ -70,7 +70,7 @@ class WP_Customize_Site_Icon_Control extends WP_Customize_Cropped_Image_Control 
 									wp.i18n.sprintf(
 										<?php
 										/* translators: %s: The selected image alt text. */
-										echo wp_json_encode( __( 'App icon preview: Current image: %s' ) )
+										echo wp_json_encode( __( 'App icon preview: Current image: %s' ) );
 										?>
 										,
 										data.attachment.alt

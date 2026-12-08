@@ -224,7 +224,7 @@ class WP_Widget_Media_Video extends WP_Widget_Media {
 	 * @since 4.8.0
 	 */
 	public function render_control_template_scripts() {
-		parent::render_control_template_scripts()
+		parent::render_control_template_scripts();
 		?>
 		<script type="text/html" id="tmpl-wp-media-widget-video-preview">
 			<# if ( data.error && 'missing_attachment' === data.error ) { #>

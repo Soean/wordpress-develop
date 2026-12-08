@@ -716,7 +716,7 @@ function confirm_user_signup( $user_name, $user_email ) {
 	<h2>
 	<?php
 	/* translators: %s: Username. */
-	printf( __( '%s is your new username' ), $user_name )
+	printf( __( '%s is your new username' ), $user_name );
 	?>
 	</h2>
 	<p><?php _e( 'But, before you can start using your new username, <strong>you must activate it</strong>.' ); ?></p>
@@ -873,7 +873,7 @@ function confirm_blog_signup( $domain, $path, $blog_title, $user_name = '', $use
 	<h2>
 	<?php
 	/* translators: %s: Site address. */
-	printf( __( 'Congratulations! Your new site, %s, is almost ready.' ), "<a href='//{$domain}{$path}'>{$blog_title}</a>" )
+	printf( __( 'Congratulations! Your new site, %s, is almost ready.' ), "<a href='//{$domain}{$path}'>{$blog_title}</a>" );
 	?>
 	</h2>
 

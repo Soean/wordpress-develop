@@ -7024,4 +7024,3 @@ function wp_is_cross_origin_isolated_request(): bool {
 
 	return true === $_wp_cross_origin_isolated;
 }
-

@@ -29,7 +29,7 @@ class Tests_Functions_Anonymization extends WP_UnitTestCase {
 	public function test_wp_privacy_anonymize_ip( $raw_ip, $expected_result ) {
 		$actual_result = wp_privacy_anonymize_data( 'ip', $raw_ip );
 
-		/* Todo test ipv6_fallback mode if keeping it.*/
+		/* Todo test ipv6_fallback mode if keeping it. */
 
 		$this->assertSame( $expected_result, $actual_result );
 	}

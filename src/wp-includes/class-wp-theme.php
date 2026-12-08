@@ -2104,7 +2104,7 @@ final class WP_Theme implements ArrayAccess {
 			_doing_it_wrong(
 				__METHOD__,
 				sprintf(
-					/* translators: %1$s: The filter name.*/
+					/* translators: %1$s: The filter name. */
 					__( 'The %1$s filter must return an integer value greater than 0.' ),
 					'<code>wp_theme_files_cache_ttl</code>'
 				),

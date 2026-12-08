@@ -1807,7 +1807,7 @@ abstract class WP_UnitTestCase_Base extends PHPUnit_Adapter_TestCase {
 	public function unlink( $file ) {
 		$exists = is_file( $file );
 		if ( $exists && ! in_array( $file, self::$ignore_files, true ) ) {
-			//error_log( $file );
+			// error_log( $file );
 			unlink( $file );
 		} elseif ( ! $exists ) {
 			$this->fail( "Trying to delete a file that doesn't exist: $file" );

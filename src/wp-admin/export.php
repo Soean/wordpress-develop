@@ -218,7 +218,7 @@ function export_date_options( $post_type = 'post' ) {
 		<legend class="screen-reader-text">
 			<?php
 			/* translators: Hidden accessibility text. */
-			_e( 'Date range:' )
+			_e( 'Date range:' );
 			?>
 		</legend>
 		<label for="post-start-date" class="label-responsive"><?php _e( 'Start date:' ); ?></label>

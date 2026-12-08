@@ -109,7 +109,7 @@ function wp_underscore_video_template() {
 		} #>
 			<?php
 		} else {
-			echo $key
+			echo $key;
 			?>
 			="{{ _.isUndefined( data.model.<?php echo $key; ?> ) ? '<?php echo $value; ?>' : data.model.<?php echo $key; ?> }}"
 			<?php

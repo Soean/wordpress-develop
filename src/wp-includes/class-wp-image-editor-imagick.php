@@ -1244,7 +1244,7 @@ class WP_Image_Editor_Imagick extends WP_Image_Editor {
 
 			// Output stream of image content.
 			header( "Content-Type: $mime_type" );
-			print $this->image->getImageBlob();
+			echo $this->image->getImageBlob();
 
 			// Reset image to original format.
 			$this->image->setImageFormat( $this->get_extension( $this->mime_type ) );

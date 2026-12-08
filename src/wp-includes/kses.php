@@ -1064,7 +1064,7 @@ function wp_sanitize_html_kses( $content, $allowed_html, $allowed_protocols = ar
 	 * requires” it, but this version of `wp_kses()` doesn’t rely on PCRE functions
 	 * to parse HTML. Given that this corrupts text, it will be skipped.
 	 */
-	//$content = wp_kses_stripslashes( $content );
+	// $content = wp_kses_stripslashes( $content );
 
 	$processor = new class( $content, $specified_allowed_html, $allowed_html, $allowed_protocols, wp_kses_uri_attributes() ) extends WP_HTML_Tag_Processor {
 		/**
