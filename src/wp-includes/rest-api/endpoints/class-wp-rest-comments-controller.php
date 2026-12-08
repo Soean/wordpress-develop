@@ -1245,8 +1245,8 @@ class WP_REST_Comments_Controller extends WP_REST_Controller {
 		}
 
 		if ( 'note' === $comment->comment_type ) {
-			$post_id   = isset( $request['post'] ) ? $request['post'] : (int) $comment->comment_post_ID;
-			$parent_id = isset( $request['parent'] ) ? $request['parent'] : (int) $comment->comment_parent;
+			$post_id   = $request['post'] ?? (int) $comment->comment_post_ID;
+			$parent_id = $request['parent'] ?? (int) $comment->comment_parent;
 			$is_moving = $post_id !== (int) $comment->comment_post_ID;
 
 			if ( $parent_id && ( $is_moving || $parent_id !== (int) $comment->comment_parent ) ) {

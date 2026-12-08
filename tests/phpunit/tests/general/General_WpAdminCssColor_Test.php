@@ -20,7 +20,7 @@ class General_WpAdminCssColor_Test extends WP_UnitTestCase {
 		parent::set_up();
 
 		global $_wp_admin_css_colors;
-		$this->original_wp_admin_css_colors = isset( $_wp_admin_css_colors ) ? $_wp_admin_css_colors : null;
+		$this->original_wp_admin_css_colors = $_wp_admin_css_colors ?? null;
 	}
 
 	public function tear_down() {

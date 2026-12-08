@@ -56,7 +56,7 @@ class Tests_Functions_wpFindHierarchyLoop extends WP_UnitTestCase {
 
 		$result = wp_find_hierarchy_loop(
 			static function ( $id ) use ( $hierarchy ) {
-				return isset( $hierarchy[ $id ] ) ? $hierarchy[ $id ] : 0;
+				return $hierarchy[ $id ] ?? 0;
 			},
 			1,
 			null

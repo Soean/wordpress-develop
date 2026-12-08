@@ -126,7 +126,7 @@ class Tests_Readme extends WP_UnitTestCase {
 	 */
 	public function parse_response_body( $response, $url ) {
 		$parsed_url = parse_url( $url );
-		$host       = isset( $parsed_url['host'] ) ? $parsed_url['host'] : $url;
+		$host       = $parsed_url['host'] ?? $url;
 
 		if ( is_wp_error( $response ) ) {
 			$error_message           = $response->get_error_message();
