@@ -179,9 +179,12 @@ class Tests_HTTP_wpHttpEncoding extends WP_UnitTestCase {
 			'gzencode()'                             => array( 'gzencode', array( self::CONTENT ) ),
 			'no optional fields'                     => array( $build, array( 0, '' ) ),
 			'header checksum'                        => array( $build, array( 2, '' ) ),
+			'extra field'                            => array( $build, array( 4, "\x05\x00EXTRA" ) ),
+			'empty extra field'                      => array( $build, array( 4, "\x00\x00" ) ),
 			'file name'                              => array( $build, array( 8, "content.txt\0" ) ),
 			'comment'                                => array( $build, array( 16, "A comment\0" ) ),
 			'file name, comment and header checksum' => array( $build, array( 26, "content.txt\0" . "A comment\0" ) ),
+			'all optional fields'                    => array( $build, array( 30, "\x05\x00EXTRA" . "content.txt\0" . "A comment\0" ) ),
 			'zlib stream with a two-byte header'     => array( 'gzcompress', array( self::CONTENT ) ),
 		);
 	}
